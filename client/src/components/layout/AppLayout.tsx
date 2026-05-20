@@ -11,8 +11,8 @@ export function AppLayout({ children }: AppLayoutProps) {
     <div className="min-h-screen bg-background">
       <Sidebar />
       <TopBar />
-      <main className="pt-16 pl-0 md:pl-64 min-h-screen">
-        <div className="p-4 md:p-8">
+      <main className="pt-16 pl-0 md:pl-72 min-h-screen bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900">
+        <div className="p-6 md:p-8">
           {children}
         </div>
       </main>

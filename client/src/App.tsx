@@ -8,11 +8,13 @@ import { ClientsPage } from "./features/clients";
 import { AgreementsPage } from "./features/agreements";
 import { ServicesPage } from "./features/services";
 import { FinancialPage } from "./features/financial";
+import { LoginPage } from "./features/auth";
 
 function Router() {
   return (
     <Switch>
-      <Route path={"/"} component={DashboardPage} />
+      <Route path={"/login"} component={LoginPage} />
+      <Route path={"/"} component={LoginPage} />
       <Route path={"/dashboard"} component={DashboardPage} />
       <Route path={"/clients"} component={ClientsPage} />
       <Route path={"/services"} component={ServicesPage} />

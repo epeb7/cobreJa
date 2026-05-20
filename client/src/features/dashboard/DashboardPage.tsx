@@ -24,8 +24,8 @@ export function DashboardPage() {
     <AppLayout>
       <div className="space-y-8">
         <div>
-          <h1 className="text-3xl font-bold text-foreground">Dashboard</h1>
-          <p className="text-muted-foreground mt-2">Visão geral do seu negócio</p>
+          <h1 className="text-4xl font-bold bg-gradient-to-r from-white to-slate-300 bg-clip-text text-transparent">Dashboard</h1>
+          <p className="text-slate-400 mt-2 text-lg">Visão geral do seu negócio em tempo real</p>
         </div>
 
         {/* KPI Cards Grid */}
